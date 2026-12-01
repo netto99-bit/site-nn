@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>NN Engenharia — ícone V5</title>
+  <rect x="0" y="0" width="64" height="64" rx="13" fill="#1A2225"/>
+  <g transform="translate(32 32) rotate(-16) scale(0.195)" fill="#C7A16C">
+    <path d="M-115 -117H70V-69H-65V63H-115Z"/>
+    <path d="M115 117H-70V69H65V-63H115Z"/>
+  </g>
+</svg>

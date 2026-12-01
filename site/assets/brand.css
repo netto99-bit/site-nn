@@ -1,0 +1,93 @@
+/* Ajuste de legibilidade para a assinatura institucional da NN. */
+.brand small {
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+.footer-brand small {
+  font-size: 11px;
+  line-height: 1.3;
+  letter-spacing: .06em;
+}
+@media (max-width: 420px) {
+  .brand { gap: 8px; }
+  .brand small { font-size: 9px; letter-spacing: .025em; }
+}
+
+/* Foto do acervo real na seção Nosso jeito de trabalhar. */
+#diferenca .way-visual > img {
+  object-position: center 48%;
+  filter: brightness(.88) saturate(.98);
+}
+
+/* Registro real de leitura técnica: contexto de obra executada pela NN. */
+.project-feature {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 44% 56%;
+  min-height: 320px;
+  overflow: hidden;
+  background: var(--off);
+  border: 1px solid var(--line);
+}
+.project-feature-image {
+  position: relative;
+  min-height: 320px;
+  background: #d4d8d5;
+}
+.project-feature-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  filter: saturate(.8) contrast(1.03);
+}
+.project-feature-image > span {
+  position: absolute;
+  left: 14px;
+  bottom: 13px;
+  color: #fff;
+  font-size: 12px;
+  background: #172023dc;
+  padding: 7px 10px;
+}
+.project-feature-copy {
+  padding: 42px clamp(30px, 5vw, 75px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.project-feature-copy h3 {
+  font-size: clamp(32px, 3.35vw, 50px);
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  margin: 18px 0 16px;
+}
+.project-feature-copy p {
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #5a6363;
+  margin: 0 0 24px;
+}
+.project-feature-copy a {
+  margin-top: auto;
+  font: 800 14px var(--font);
+  text-decoration: none;
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 7px;
+}
+@media (max-width: 900px) {
+  .project-feature { grid-template-columns: 1fr; }
+  .project-feature-image { min-height: 305px; }
+  .project-feature-copy { padding: 36px 32px 42px; }
+}
+@media (max-width: 680px) {
+  .project-feature-image { min-height: 245px; }
+  .project-feature-copy { padding: 30px 25px 33px; }
+  .project-feature-copy h3 { font-size: 35px; }
+  .project-feature-image > span { font-size: 11px; }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+ <title>NN Engenharia — símbolo abstrato Encaixe V5</title>
+ <g transform="translate(160 160) rotate(-16) scale(1.04)" fill="#C7A16C">
+  <path d="M-115 -117H70V-69H-65V63H-115Z"/>
+  <path d="M115 117H-70V69H65V-63H115Z"/>
+ </g>
+</svg>
